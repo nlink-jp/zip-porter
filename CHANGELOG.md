@@ -1,5 +1,13 @@
 # Changelog
 
+## [Unreleased]
+
+### Fixed
+
+- Release archives no longer contain the absolute paths of the machine that built
+  them (`strip -S` before signing), and `make verify-release` refuses an
+  archive that does.
+
 ## [v0.14.0] - 2026-11-01
 
 ### Added
